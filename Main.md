@@ -1,1 +1,2 @@
-# Period Table Internet Data Base
+# Periodic Table Internet Data Base
+### Created by The Elementalists
