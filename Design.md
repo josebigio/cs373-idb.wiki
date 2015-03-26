@@ -51,15 +51,17 @@ Groups are very similar to periods, grouping a series of elements together based
 Lastly, the Trivia class represents an interesting aspect of a particular element, group or period.  Entries in this Entity will take the form, "Did you know that Hydrogen is forged in the stars?", and other similar interesting factoids.  Each independent trivia element will have an id number as its primary key which, is automatically computed by the system framework. Each trivia item contains three foreign keys; one for elements, periods and groups each. Only one of these numbers holds a real value relating to entity with which it is associated. For example, if we are discussing a trivia item related to a group, its period_row and element_atomic_number will be null.
 
 ###Front- end:
-* _Technologies:_
 
-    **Twitter Bootstrap CSS framework**.  Bootstrap gives responsiveness to the page design, allowing it to scale properly on various screen sizes.  It provides a variety of helpful assets used in the project including a navigation bar, billboards for many pages, a carousel image viewer on the home-page, and layout aid using Bootstrap’s scaffolding classes.
+####Technologies
 
-    ** _HTML & CSS_**
+* _Twitter Bootstrap CSS Framework_  
+    * Bootstrap gives responsiveness to the page design, allowing it to scale properly on various screen sizes.  It provides a variety of helpful assets used in the project including a navigation bar, billboards for many pages, a carousel image viewer on the home-page, and layout aid using Bootstrap’s scaffolding classes.
+
+* _HTML & CSS_
+    * Current content is generated using static generated HTML.  Each unique set of entities references their own CSS file which dictates their page styling.
 
 * _Jinja2 Template Engine_
-
-A templating tool integrated into Flask to aid in uniformity between layouts and design.  It allows populating template pages with information or using inheritance between template pages to create a diversity of pages with uniform design.
+    * A templating tool integrated into Flask to aid in uniformity between layouts and design.  It allows populating template pages with information or using inheritance between template pages to create a diversity of pages with uniform design.
 
 ###Routing:
 Flask manages the routing for the website.  Currently the structure is as follows:
