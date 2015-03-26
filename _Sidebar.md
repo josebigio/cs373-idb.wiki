@@ -1,13 +1,14 @@
-###The Periodic Table Project by
+###The Periodic Table Project 
+_by_
 
-Jose Bigio
+* Jose Bigio
 
-Logan Bishop
+* Logan Bishop
 
-Aizhuldyz Gabbassova
+* Aizhuldyz Gabbassova
 
-Nathan Giles
+* Nathan Giles
 
-Colin Murray
+* Colin Murray
 
-Tehreem Syed
+* Tehreem Syed
