@@ -34,7 +34,7 @@ Resulting API is expected to have the following calls:
 
 ##Flask
 
-As seen in our UML diagram, our database will have four main entities: groups, periods, elements and trivias. Models.py will have the source code to represent these entities and they are organized in a typical object oriented manner. Every entity is a class that inherits from the db.Model base class provided by the SQLAlchelmy/Flask framework. To represent relationships, the db object provides us with the relationship method and a column variable to represent columns. It is important to mention that the flask models do not require any SQL terminology as the framework will take care of translating our object oriented like syntax into proper queries.
+As seen in our UML diagram, our database will have four main entities: groups, periods, elements and trivia. Models.py will have the source code to represent these entities and they are organized in a typical object oriented manner. Every entity is a class that inherits from the db.Model base class provided by the SQLAlchelmy/Flask framework. To represent relationships, the db object provides us with the relationship method and a column variable to represent columns. It is important to mention that the flask models do not require any SQL terminology as the framework will take care of translating our object oriented like syntax into proper queries.
 
 Elements will use their atomic number as the primary key and will have two foreign keys: a number that denotes its group membership and a second number that correlates to the period. Additionally, it will hold a one to many relationship to our Trivia class. This way any element, such as Hydrogen, can have multiple trivia classes relating to its group, period, and its individual characteristics. The remaining columns only store data: symbol, name, atomic mass and history.
 
@@ -53,18 +53,19 @@ Lastly, the Trivia class represents an interesting aspect of a particular elemen
 
 * _Jinja2 Template Engine_
 
-    Jinja2 Template Engine - a templating tool integrated into Flask to aid in uniformity between layouts and design.  It allows populating template pages with information or using inheritance between template pages to create a diversity of pages with uniform design.
+A templating tool integrated into Flask to aid in uniformity between layouts and design.  It allows populating template pages with information or using inheritance between template pages to create a diversity of pages with uniform design.
 
 ###Routing:
 Flask manages the routing for the website.  Currently the structure is as follows:
-* /   	- home page, index
+* **/**   	- home page, index
     * Calls index() function
-* /about 	- group age, info on team members:
+* **/about** 	- group age, info on team members:
     * Calls about() function
-* /group/<name>	- based on the name provided, yields a page describing the group.
+* **/group/<name>**    - based on the name provided, yields a page describing the group.
    * Calls group(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
-* /period/<#>	- based on the period number, yields a page describing that period.
+* **/period/<#>**	- based on the period number, yields a page describing that period.
     * Calls period(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
-* /element/<name>- based on the element name provided, yields that element’s page.
+* **/element/<name>**- based on the element name provided, yields that element’s page.
     * calls element(name=none) function.  If name is absent or incorrect, a “Page not found” error is display
-* Each function call returns the correct flask template page using the render_template function.
+
+Each function call returns the correct flask template page using the render_template function.
