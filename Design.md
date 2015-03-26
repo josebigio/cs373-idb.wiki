@@ -64,7 +64,7 @@ Lastly, the Trivia class represents an interesting aspect of a particular elemen
     * A templating tool integrated into Flask to aid in uniformity between layouts and design.  It allows populating template pages with information or using inheritance between template pages to create a diversity of pages with uniform design.
 
 ###Splash Page 
-     The interactive,dynamic periodic table on the home page was inspired from http://cssdeck.com/labs/periodic-table. 
+     The interactive,dynamic periodic table on the home page was inspired from [Hugo Giraudel's periodic table project](http://cssdeck.com/labs/periodic-table/).
 ###Routing:
 Flask manages the routing for the website.  Currently the structure is as follows:
 * **/**   	- home page, index
