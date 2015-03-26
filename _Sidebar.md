@@ -1,4 +1,4 @@
-The Periodic Table Project by
+###The Periodic Table Project by
 
 Jose Bigio
 
