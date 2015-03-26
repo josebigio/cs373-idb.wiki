@@ -21,3 +21,4 @@ Flask manages the routing for the website.  Currently the structure is as follow
     * Calls period(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
 * /element/<name>- based on the element name provided, yields that element’s page.
     * calls element(name=none) function.  If name is absent or incorrect, a “Page not found” error is display
+* Each function call returns the correct flask template page using the render_template function.
