@@ -13,11 +13,11 @@
 Flask manages the routing for the website.  Currently the structure is as follows:
 * /   	- home page, index
     * Calls index() function
-/about 	- group age, info on team members:
-Calls about() function
-/group/<name>	- based on the name provided, yields a page describing the group.
-calls group(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
-/period/<#>	- based on the period number, yields a page describing that period.
-calls period(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
-/element/<name>- based on the element name provided, yields that element’s page.
-calls element(name=none) function.  If name is absent or incorrect, a “Page not found” error is display
+* /about 	- group age, info on team members:
+    * Calls about() function
+* /group/<name>	- based on the name provided, yields a page describing the group.
+   * Calls group(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
+* /period/<#>	- based on the period number, yields a page describing that period.
+    * Calls period(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
+* /element/<name>- based on the element name provided, yields that element’s page.
+    * calls element(name=none) function.  If name is absent or incorrect, a “Page not found” error is display
