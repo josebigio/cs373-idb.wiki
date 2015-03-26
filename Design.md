@@ -1,0 +1,70 @@
+##RESTful API
+
+The Elementalists' Periodic Table API seeks to provide information about standard periodic table elements, groups, and periods on the fly.We created a Restful API documentation, using online tool Apiary which provided a convenient way to mock up a RESTful API.  Using the in-site API Blueprint Editor, a mock up can be generated, documented, and shared with team members.
+
+Resulting API is expected to have the following calls:
+
+* **GET** /api/element
+    * Lists all the elements in the periodic table database
+
+* **GET** /api/element/element_id
+    * where element_id =Numeric id of the element representing atomic number.  
+    * Returns a single element with all of its properties and details.
+
+* **GET** /api/period
+    * Lists all the periods in the periodic table database
+
+* **GET** /api/period/period_id
+    * where period_id = period number of the period in the periodic table (ranging from 1 - 8) 
+    * Returns an individual period with its’ respective details. 
+
+* **GET** /api/group/
+    * Lists all the groups in the periodic table database 
+
+* **GET** /api/group/group_id
+    * where group_id = Group number of the group in the periodic table (ranging from 1 -18)
+    * Returns an individual group with its’ group properties and details.
+
+* **GET** /api/trivia
+    * Lists all trivia in the periodic table database
+
+* **GET** /api/trivia/trivia_id
+    * where trivia_id = trivia number in the periodic table database
+    * Returns an individual trivia about periodic table components.
+
+##Flask
+
+As seen in our UML diagram, our database will have four main entities: groups, periods, elements and trivias. Models.py will have the source code to represent these entities and they are organized in a typical object oriented manner. Every entity is a class that inherits from the db.Model base class provided by the SQLAlchelmy/Flask framework. To represent relationships, the db object provides us with the relationship method and a column variable to represent columns. It is important to mention that the flask models do not require any SQL terminology as the framework will take care of translating our object oriented like syntax into proper queries.
+
+Elements will use their atomic number as the primary key and will have two foreign keys: a number that denotes its group membership and a second number that correlates to the period. Additionally, it will hold a one to many relationship to our Trivia class. This way an element like Hydrogen can have multiple trivia classes, such as where it can be found and what its common uses are. The remaining columns only store data: symbol, name, atomic mass and history.
+
+Periods will use their row as the primary key. Since every row is unique there is no need to assign a surrogate key. Unlike the element class, Period has an init method that allows it to have an optional description and property. Its representation will just be its row. Lastly, it will have two relationships created using the db.relationship method provided by the framework: the elements it holds and trivias it holds. This way for example, Period 1 will store Helium and Hydrogen and trivias like historical information about it. The other data columns it will has are description and properties.
+
+Groups are very similar to periods only that they are columns of the period table. Every group will have its column as its primary key and just like periods, will have a one to many relationship to the Trivia class for the same reasons. Since groups have names like Alkali, its init method will take one additional parameter to provide its name. Its representation is just its column number.
+
+Lastly, the Trivia class is supposed represent an interesting aspect of a particular element, group or period. For example did you know that Hydrogen is forged in the stars? Trivia’s will have an id as its primary key which is automatically computed by the framework. To maintain the 0 to many relationship it was with elements, periods and groups, it will three foreign keys respectively. Only of them should be not null. For example if we are discussing a trivia related to a group, its period_row and element_atomic_number will be null.
+
+###Front- end:
+* _Technologies:_
+
+    Twitter Bootstrap CSS framework.  Bootstrap gives responsiveness to the page design, allowing it to scale properly on various screen sizes.  It provides a variety of helpful assets used in the project including a navigation bar, billboards for many pages, a carousel image viewer on the home-page, and layout aid using Bootstrap’s scaffolding classes.
+
+* _HTML & CSS_
+
+* _Jinja2 Template Engine_
+
+    Jinja2 Template Engine - a templating tool integrated into Flask to aid in uniformity between layouts and design.  It allows populating template pages with information or using inheritance between template pages to create a diversity of pages with uniform design.
+
+###Routing:
+Flask manages the routing for the website.  Currently the structure is as follows:
+* /   	- home page, index
+    * Calls index() function
+* /about 	- group age, info on team members:
+    * Calls about() function
+* /group/<name>	- based on the name provided, yields a page describing the group.
+   * Calls group(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
+* /period/<#>	- based on the period number, yields a page describing that period.
+    * Calls period(name=none) function.  If name is absent or incorrect, a “Page not found” error is displayed.
+* /element/<name>- based on the element name provided, yields that element’s page.
+    * calls element(name=none) function.  If name is absent or incorrect, a “Page not found” error is display
+* Each function call returns the correct flask template page using the render_template function.
