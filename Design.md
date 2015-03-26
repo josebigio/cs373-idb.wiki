@@ -9,13 +9,10 @@
 
     Jinja2 Template Engine - a templating tool integrated into Flask to aid in uniformity between layouts and design.  It allows populating template pages with information or using inheritance between template pages to create a diversity of pages with uniform design.
 
-
-Jinja2 Template Engine - a templating tool integrated into Flask to aid in uniformity between layouts and design.  It allows populating template pages with information or using inheritance between template pages to create a diversity of pages with uniform design.
-
 #Routing:
 Flask manages the routing for the website.  Currently the structure is as follows:
-/   	- home page, index
-Calls index() function
+* /   	- home page, index
+    * Calls index() function
 /about 	- group age, info on team members:
 Calls about() function
 /group/<name>	- based on the name provided, yields a page describing the group.
