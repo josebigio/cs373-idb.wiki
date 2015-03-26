@@ -1,3 +1,7 @@
+## UML Design
+The internal structure of our database is based on this UML design.
+![Our UML Design]()
+
 ##RESTful API
 
 The Elementalists' Periodic Table API seeks to provide information about standard periodic table elements, groups, and periods on the fly.  We created a Restful API documentation, using online tool Apiary which provided a convenient way to mock up a RESTful API.  Using the in-site API Blueprint Editor, a mock up can be generated, documented, and shared with team members.
