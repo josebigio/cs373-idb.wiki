@@ -1,6 +1,6 @@
 ##RESTful API
 
-The Elementalists' Periodic Table API seeks to provide information about standard periodic table elements, groups, and periods on the fly.We created a Restful API documentation, using online tool Apiary which provided a convenient way to mock up a RESTful API.  Using the in-site API Blueprint Editor, a mock up can be generated, documented, and shared with team members.
+The Elementalists' Periodic Table API seeks to provide information about standard periodic table elements, groups, and periods on the fly.  We created a Restful API documentation, using online tool Apiary which provided a convenient way to mock up a RESTful API.  Using the in-site API Blueprint Editor, a mock up can be generated, documented, and shared with team members.
 
 Resulting API is expected to have the following calls:
 
@@ -34,11 +34,7 @@ Resulting API is expected to have the following calls:
 
 ##Flask
 
-As seen in our UML diagram, our database will have **four** main entities: 
-    1. groups
-    2. periods
-    3. elements 
-    4. trivia. 
+As seen in our UML diagram, our database will have **four** main entities: groups, periods,elements and trivia. 
 
 [Models.py](https://github.com/josebigio/cs373-idb/blob/master/app/models.py) has the source code to represent these entities and they are organized in a typical object oriented manner. Every entity is a class that inherits from the db.Model base class provided by the _SQLAlchelmy/Flask framework_. To represent relationships, the db object provides us with the relationship method and a column variable to represent columns. It is important to mention that the flask models do not require any SQL terminology as the framework will take care of translating our object oriented like syntax into proper queries.
 
