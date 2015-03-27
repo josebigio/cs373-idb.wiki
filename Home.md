@@ -3,13 +3,13 @@ Welcome to the cs373-idb wiki!
 # The Periodic Table Project
 
 by
-
-Jose Bigio
-Logan Bishop
-Aizhuldyz Gabbassova
-Nathan Giles
-Colin Murray
-Tehreem Syed
+**Team Elementalists:**
+    Jose Bigio
+    Logan Bishop
+    Aizhuldyz Gabbassova
+    Nathan Giles
+    Colin Murray
+    Tehreem Syed
 
 ## Project site: 
 http://theperiodictableproject.tk/
@@ -42,23 +42,23 @@ http://theperiodictableproject.tk/
   Lastly, all flask dependencies must be installed:
 
   
-  <$ flask/bin/pip install flask
+  `$ flask/bin/pip install flask`
 
-  $ flask/bin/pip install flask-login
+  `$ flask/bin/pip install flask-login`
 
-  $ flask/bin/pip install flask-openid
+  `$ flask/bin/pip install flask-openid`
 
-  $ flask/bin/pip install flask-mail
+  `$ flask/bin/pip install flask-mail`
 
-  $ flask/bin/pip install flask-sqlalchemy
+  `$ flask/bin/pip install flask-sqlalchemy`
 
-  $ flask/bin/pip install sqlalchemy-migrate
+  `$ flask/bin/pip install sqlalchemy-migrate`
 
-  $ flask/bin/pip install flask-whooshalchemy
+  `$ flask/bin/pip install flask-whooshalchemy`
   
-  $ flask/bin/pip install flask-wtf
+  `$ flask/bin/pip install flask-wtf`
   
-  $ flask/bin/pip install flask-babel
+  `$ flask/bin/pip install flask-babel`
   
   $ flask/bin/pip install guess_language
   
