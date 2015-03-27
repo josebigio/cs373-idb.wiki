@@ -82,14 +82,14 @@ http://theperiodictableproject.tk/
 
      `$ ./test`
 
-## Dependencies:
+ ## Dependencies:
 
-Python 2.7 (using Flask’s internal python version)
+    Python 2.7 (using Flask’s internal python version)
 
-Twitter Bootstrap
+    Twitter Bootstrap
 
-Flask 0.10.1
+    Flask 0.10.1
 
-Rackspace Server 
+    Rackspace Server 
 
-Caffeine
+    Caffeine
