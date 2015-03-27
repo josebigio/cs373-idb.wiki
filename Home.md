@@ -4,11 +4,18 @@ Welcome to the cs373-idb wiki!
 
 by
 **Team Elementalists:**
+
+
     Jose Bigio
+
     Logan Bishop
+
     Aizhuldyz Gabbassova
+
     Nathan Giles
+
     Colin Murray
+
     Tehreem Syed
 
 ## Project site: 
