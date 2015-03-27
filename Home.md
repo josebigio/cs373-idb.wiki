@@ -19,7 +19,7 @@ by
     Tehreem Syed
 
 ## Project site: 
-http://theperiodictableproject.tk/
+http://104.239.138.103/
 
 ## Usage for Flask Model:
     <TODO: Colin add Server running steps here>
