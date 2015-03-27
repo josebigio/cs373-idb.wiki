@@ -42,7 +42,7 @@ http://theperiodictableproject.tk/
   Lastly, all flask dependencies must be installed:
 
   
-  $ flask/bin/pip install flask
+  `$ flask/bin/pip install flask
 
   $ flask/bin/pip install flask-login
 
@@ -64,5 +64,5 @@ http://theperiodictableproject.tk/
   
   $ flask/bin/pip install flipflop
 
-  $ flask/bin/pip install coverage
+  $ flask/bin/pip install coverage`
 
