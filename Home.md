@@ -60,9 +60,8 @@ http://theperiodictableproject.tk/
   
   `$ flask/bin/pip install flask-babel`
   
-  $ flask/bin/pip install guess_language
+  `$ flask/bin/pip install guess_language`
   
-  $ flask/bin/pip install flipflop
-
-  $ flask/bin/pip install coverage`
+  `$ flask/bin/pip install flipflop`
+  `$ flask/bin/pip install coverage`
 
