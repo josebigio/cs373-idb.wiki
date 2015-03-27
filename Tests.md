@@ -4,10 +4,10 @@ Unit tests for our models can be found in tests.py. They are built using the typ
 
 Lastly, it includes tests to make sure that all our relationships are working. For example, we test to see if we can add two elements to a group, then query that group and inspect its elements. In total we provide 11 test cases that ensure the robustness of our database.
 
-*Test Model*
+**Test Model**
 
 
-preq: setup the model mentioned above 
+preq:_ setup the model mentioned above_ 
 
 
 location: 
