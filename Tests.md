@@ -6,9 +6,9 @@ Lastly, it includes tests to make sure that all our relationships are working. F
 
 
 Test Model
-preq: setup the model mentioned above `
+preq: setup the model mentioned above 
 location: 
 `test.py `
 Run the following command in the terminal in the root directory:
 `$ ./test`
-`
+
