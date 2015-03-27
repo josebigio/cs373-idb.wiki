@@ -80,7 +80,10 @@ http://theperiodictableproject.tk/
 
   Run the following command in the terminal in the root directory:
 
-     `$ ./test`
+     `$ ./tests.py`
+  
+  Or from our rackspace server using:
+     `http://104.239.138.103/testexecute/`
 
  ## Dependencies:
 
