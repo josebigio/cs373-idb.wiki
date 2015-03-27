@@ -73,18 +73,19 @@ http://theperiodictableproject.tk/
 
   `$ flask/bin/pip install coverage`
 ## Test Model:
+  Either run them from the rackspase repo using:
+      `http://104.239.138.103/testexecute/`
+  
+  Or:
 
-  preq: setup the model mentioned above 
-
-  location: test.py 
-
-  Run the following command in the terminal in the root directory:
+  Run the following after following the steps outlined above in the root directory
 
      `$ ./tests.py`
   
-  Or from our rackspace server using:
-     `http://104.239.138.103/testexecute/`
+  
 
+  
+ 
  ## Dependencies:
 
     Python 2.7 (using Flask’s internal python version)
