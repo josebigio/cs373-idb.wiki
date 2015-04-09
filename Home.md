@@ -21,9 +21,15 @@ by
 ## Project site: 
 http://theperiodictableproject.me
 
+## Changes for v.2 (4/9/2015)
+* Updated UML diagram and updated documentation to reflect new database structure.
+* Documented data collection process including source sites for information.
+* Documented data base setup, as well as structuring of flask models.
+* Documented use of SQLAlchemy for creation of database.
+
 ## Usage for Flask Model:
 
-1. Pull from the master repo.
+1. Pull from the master repository.
 
 
 2. Setting up virtual environment and  installation:
@@ -70,6 +76,7 @@ http://theperiodictableproject.me
   `$ flask/bin/pip install flipflop`
 
   `$ flask/bin/pip install coverage`
+
 ## Test Model:
   Either run them from the rackspase repo using:
       `http://104.239.138.103/testexecute/`
@@ -79,10 +86,6 @@ http://theperiodictableproject.me
   Run the following after following the steps outlined above in the root directory
 
      `$ ./tests.py`
-  
-  
-
-  
  
  ## Dependencies:
 
