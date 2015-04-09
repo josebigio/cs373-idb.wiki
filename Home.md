@@ -91,9 +91,15 @@ http://104.239.138.103/
     Python 2.7 (using Flask’s internal python version)
 
     Twitter Bootstrap
-
+ 
     Flask 0.10.1
 
+    Jinja Templating 
+
     Rackspace Server 
+
+    Postgres SQL
+
+    SQLAlchemy
 
     Caffeine
