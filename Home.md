@@ -22,8 +22,6 @@ by
 http://theperiodictableproject.me
 
 ## Usage for Flask Model:
-    <TODO: Colin add Server running steps here>
-
 
 1. Pull from the master repo.
 
