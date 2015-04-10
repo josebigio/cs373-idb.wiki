@@ -26,6 +26,8 @@ http://theperiodictableproject.me
 * Documented data collection process including source sites for information.
 * Documented data base setup, as well as structuring of flask models.
 * Documented use of SQLAlchemy for creation of database.
+* Added simple guide to working with Posgres.
+* Detailed API structure.
 
 ## Usage for Flask Model:
 
