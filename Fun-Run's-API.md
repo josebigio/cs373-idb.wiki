@@ -8,17 +8,17 @@ To do so, we used the api call http://104.239.139.43:8000/api/funruns which retu
 
 The relevant code for obtaining this parameters is shown below:
 
-		@app.route('/funRun')
-		 def funRunApi():
+	@app.route('/funRun')
+	 def funRunApi():
 
-		    response = urllib2.urlopen('http://104.239.139.43:8000/api/funruns')
-		    data = json.load(response)
-		    fun_run_arr = data.get('funruns')
-		    result = []
-		    for fun_run in fun_run_arr:
-		        lat, lon = getLatLonFromMapUrl(fun_run['map_url'])
-		        result.append([lat, lon, fun_run['name'].encode('ascii','ignore'), fun_run['website'].encode('ascii','ignore')])
-		    return render_template("funRunApi.html", funRunArr=result)
+	    response = urllib2.urlopen('http://104.239.139.43:8000/api/funruns')
+	    data = json.load(response)
+	    fun_run_arr = data.get('funruns')
+	    result = []
+	    for fun_run in fun_run_arr:
+	        lat, lon = getLatLonFromMapUrl(fun_run['map_url'])
+	        result.append([lat, lon, fun_run['name'].encode('ascii','ignore'), fun_run['website'].encode('ascii','ignore')])
+	    return render_template("funRunApi.html", funRunArr=result)
 
 As one can infer from code snippet above, we feed this parameters into our Jinga-HTML site.
 Using the google map's api is pretty standard. The relevant code is displayed blow:
