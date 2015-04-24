@@ -9,7 +9,6 @@ To do so, we used the api call http://104.239.139.43:8000/api/funruns which retu
 The relevant code for obtaining this parameters is shown below:
 
 `
-	@app.route('/funRun')
 	 def funRunApi():
 
 	    response = urllib2.urlopen('http://104.239.139.43:8000/api/funruns')
