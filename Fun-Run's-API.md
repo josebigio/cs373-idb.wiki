@@ -21,3 +21,41 @@ The relevant code for obtaining this parameters is shown below:
 	    return render_template("funRunApi.html", funRunArr=result)
 
 `
+
+As one can infer from code snippet above, we feed this parameters into our Jinga-HTML site.
+Using the google map's api is pretty standard. The relevant code is displayed blow:
+
+`<style type="text/css">`
+      `html, body, #map-canvas { height: 100%; margin: 0; padding: 0;}`
+    `</style>`
+    `<script type="text/javascript"`
+      `src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDTaAXz9K-GMoN1b10fCZc1CxbUdrTMfP4">`
+    `</script>`
+    `<script type="text/javascript">`
+      `function initialize() {`
+        `var mapOptions = {`
+          `center: { lat: 39.8282, lng: -98.5795},`
+          `zoom: 5`
+        `};`
+        `var map = new google.maps.Map(document.getElementById('map-canvas'),`
+            `mapOptions);`
+        `{% autoescape false %}`
+        `var groupAPIArr = {{ funRunArr }};`
+        `{% endautoescape %}`
+        `for (i = 0; i < groupAPIArr.length; i++) {`
+            `funRun = groupAPIArr[i];`
+              `var marker = new google.maps.Marker({`
+                  `position: new google.maps.LatLng(funRun[0], funRun[1]),`
+                  `map: map,`
+                  `title: funRun[2],`
+                  `url: funRun[3]`
+              `});`
+              `google.maps.event.addListener(marker, 'click', function () {`
+                  `window.location.href = this.url;`
+              `});`
+        `}`
+      `}`
+
+
+      `google.maps.event.addDomListener(window, 'load', initialize);`
+    `</script> `
