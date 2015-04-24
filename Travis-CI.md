@@ -19,7 +19,7 @@ Once you've "flipped the switch" on your repo the next step is creating the .tra
 ***
 
 
-## Creating the .travis.yml<
+## Creating the .travis.yml
 
 ***
 
@@ -32,7 +32,7 @@ python:
   - "2.7"
 '''
 
-###Dependencies<
+###Dependencies
 
 With the correct interpreter we can now install the list of dependencies for our flask project. The install tag is used here, followed by the dependency we wish to install. A basic example would be:
 
@@ -71,7 +71,7 @@ before_script:
   - psql -c 'create database testing_db;' -U postgres
 '''
 
-###Scripts<
+###Scripts
 
 We can specify scripts to be run which can be used to both run our unit tests, and in our case perform extra tests such as verifying our file structure and automatically adding the latest git.log file to our repository. For a very basic way to run our unit tests, you can use [nosetests](https://nose.readthedocs.org/en/latest/) and the script travis yml key:
 
