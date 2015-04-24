@@ -1,4 +1,4 @@
-##Implementatio of POSGres Full Text Search
+##Implementation of POSGres Full Text Search
 ###The Engine - A brief tutorial
 The engine for our website's search is based on the capabilities of the POSGres full text search.  The premise behind this methodology is to take a set of search terms, break them into lexemes, and compare them to a set of all lexemes contained within a row of our table. 
 
