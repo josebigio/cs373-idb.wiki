@@ -12,7 +12,7 @@ Continuous Integration is rapidly becoming a must have for software communities 
 
 Of course, the first step of using Travis is to register your account.  You can sign in with your Github account which makes your life a lot easier, as it will automatically populate a list of your repos, allowing you to simply flip a switch to enable Travis CI on that repository.  Navigating to this page will grant you a view something like this: 
 
-![travis_setup](https://colinmurraycs373.files.wordpress.com/2015/04/travis_setup.png?w=300)
+![travis_setup](https://colinmurraycs373.files.wordpress.com/2015/04/travis_setup.png)
 
 Once you've "flipped the switch" on your repo the next step is creating the .travis.yml file.
 
