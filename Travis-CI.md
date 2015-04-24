@@ -27,9 +27,9 @@ The .travis.yml (yet another markup language) file defines the steps that will b
 
 To start, we'll have to specify the version of the python interpreter we're using (2.7 in our case):
 
-`language: python`
-`python:`
-  `- "2.7"`
+		language: python
+		python:
+			- "2.7"
 
 
 ###Dependencies
