@@ -29,6 +29,12 @@ http://theperiodictableproject.me
 * Added simple guide to working with Posgres.
 * Detailed API structure.
 
+## Changes for v.3 (4/23/2015)
+* Added documentation on the searching infrastructure for the website.
+* Added commentary on our sister groups API
+* Documented the creation of the timeline
+* Documented creation of quizzes
+
 ## Usage for Flask Model:
 
 1. Pull from the master repository.
